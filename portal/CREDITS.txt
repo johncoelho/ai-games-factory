@@ -13,6 +13,7 @@ Quadros com logo de app nas salas de squad (LOGO_*, portal/tools/gen-quadros-log
   LOGO_MARKETING_SQUAD: "# MKT TEAM", desenhado em pixel art na fabrica.
   LOGO_AI4ALL: icone do app AI4ALL (identidade v3 "Selva", produto da fabrica), reduzido para pixel art.
   LOGO_IA4STUDANTS: icone de loja do app Beagow (produto da fabrica, sala BEAGOW SQUAD), reduzido para pixel art.
+  LOGO_AGENTIC_STACK: icone do proprio portal (icons/factory-512.png, arte da fabrica), recorte 22x22 da grade original.
 
 TV, fliperama, pebolim, xadrez, bar, sinuca, mesa de reuniao, cafe, banheiro e variantes de avatar: arte original da fabrica (portal/tools).
 Personagens baseados em Metro City, de JIK-A-4 (https://jik-a-4.itch.io/metrocity-free-topdown-character-pack).
