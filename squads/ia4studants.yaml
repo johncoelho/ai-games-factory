@@ -4,7 +4,7 @@ nome: IA4STUDANTS
 repo: github.com/johncoelho/ia4studants
 quadro: { tipo: github-projects, owner: johncoelho, numero: 7 }
 squad: .claude/agents
-nome_squad: IA4STUDANTS SQUAD
+nome_squad: BEAGOW SQUAD
 equipe:
   principal: PM
   po: Freire
