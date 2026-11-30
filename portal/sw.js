@@ -1,13 +1,13 @@
 /* Service worker do portal (PWA). Simples e conservador, de proposito:
  * - so cuida do shell estatico do proprio site; qualquer outra origem (Supabase, GitHub) passa direto, sem cache;
- * - paginas (navegacao): rede primeiro, para nunca prender um index.html velho; o cache so entra se estiver sem rede;
+ * - paginas (navegacao): rede primeiro, sempre revalidada (fura o cache HTTP), para nunca prender um index.html velho; o cache so entra se estiver sem rede;
  * - js/css com hash no nome (assets/index-AbC123.js): cache primeiro, seguro porque o nome muda a cada release;
  * - todo o resto (JSON de layout, imagens, dados) vai direto para a rede, sem cache;
  * - a versao abaixo e gravada no build; ao mudar, os caches antigos sao apagados na ativacao e o SW novo assume na hora.
  */
-const VERSAO = '20261130032833-index-Dx2n2p8l';
+const VERSAO = '20261130104629-index-CK-dfV44';
 const CACHE = 'factory-shell-' + VERSAO;
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/factory-192.png', './icons/factory-512.png'].concat(["./assets/browser-CN3qBirH.js","./assets/browserMock-DS7AQmyO.js","./assets/index-Dx2n2p8l.js","./assets/index-LahxKHqq.css","./assets/rolldown-runtime-CNC7AqOf.js"]); // __ASSETS__: js/css com hash, gravados no build (abre offline na primeira visita)
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/factory-192.png', './icons/factory-512.png'].concat(["./assets/browser-CN3qBirH.js","./assets/browserMock-Brod_sTM.js","./assets/index-CK-dfV44.js","./assets/index-LahxKHqq.css","./assets/rolldown-runtime-CNC7AqOf.js"]); // __ASSETS__: js/css com hash, gravados no build (abre offline na primeira visita)
 const COM_HASH = /\/assets\/[^/]+-[A-Za-z0-9_-]{8}\.(?:js|css)$/;
 
 self.addEventListener('install', (e) => {
@@ -28,7 +28,9 @@ self.addEventListener('fetch', (e) => {
 
   if (req.mode === 'navigate') {
     e.respondWith(
-      fetch(req).then(
+      // cache 'no-cache': revalida sempre com o servidor (304 barato). Sem isso o cache HTTP do navegador
+      // (o Pages manda max-age=600) pode devolver um index.html velho que aponta para um bundle ja apagado: tela em branco pos-deploy.
+      fetch(req, { cache: 'no-cache' }).then(
         (res) => {
           if (res.ok && !url.search) {
             const copia = res.clone(); // clonar antes de devolver, senao o corpo ja foi consumido
