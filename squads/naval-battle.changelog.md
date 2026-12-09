@@ -1,3 +1,5 @@
+## [Sem versão do app] — 2026-12-09 · Site: crédito de áudio sem o link quebrado (#205)
+## [Sem versão do app] — 2026-12-07 · Banco: anon sem EXECUTE em 19 RPCs (#200)
 ## [Sem versão do app] — 2026-12-07 · Repositório privado: site e rotinas preparados
 ## [0.50.4] — 2026-12-06 · Nome da trilha sonora nos Ajustes (#171)
 ## [0.50.3] — 2026-12-06 · Navio inimigo na pintura Padrão (#197) e QA iOS sem sujar os contadores (#194)
