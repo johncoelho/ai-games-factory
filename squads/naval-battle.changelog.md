@@ -1,3 +1,17 @@
+## [0.51.3] — 25/12/2026 · Sobras do desenho antigo (#214)
+## [0.51.2] — 25/12/2026 · Aviso do Arcade e ajustes depois do QA da 0.51.1 (#214)
+## [0.51.1] — 25/12/2026 · Correções do QA da 0.51.0 (#214)
+## [0.51.0] — 25/12/2026 · Batalha Naval Arcade (Maré Acesa) (#214)
+## [Sem versão do app] — 2026-12-24 · Batalha no visual "Maré Acesa", fatias F1 a F4 (#214)
+## [Sem versão do app] — 2026-12-25 · Banco: só quem recebe responde ao pedido de amizade (#228)
+## [Sem versão do app] — 2026-12-25 · CI: Android compilado no PC para o teste interno da Play
+## [Sem versão do app] — 2026-12-25 · Banco: vitória rápida contra o adversário virtual volta a pagar (#227)
+## [Sem versão do app] — 2026-12-25 · Banco: sempre algo a resgatar, servidor (#226)
+## [Sem versão do app] — 2026-12-10 · Banco/Push: retorno único para contas dormentes da temporada de Verão (#210)
+## [Sem versão do app] — 2026-12-10 · Banco: teto diário de partidas contra bot sobe de 10 para 30 (#208)
+## [Sem versão do app] — 2026-12-09 · Docs: alinhados ao repo privado, Actions sem cota e Xcode Cloud (#206)
+## [Sem versão do app] — 2026-12-09 · Docs: Codemagic fica de reserva, Xcode Cloud segue como rota iOS
+## [Sem versão do app] — 2026-12-09 · Infra: `codemagic.yaml` (rota 2 de build iOS) (#204)
 ## [Sem versão do app] — 2026-12-09 · Site: crédito de áudio sem o link quebrado (#205)
 ## [Sem versão do app] — 2026-12-07 · Banco: anon sem EXECUTE em 19 RPCs (#200)
 ## [Sem versão do app] — 2026-12-07 · Repositório privado: site e rotinas preparados
