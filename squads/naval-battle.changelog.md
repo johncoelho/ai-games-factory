@@ -1,3 +1,4 @@
+## Site e fichas — 25/12/2026 · Batalha Naval Arcade nas lojas e no site (#215)
 ## [0.51.3] — 25/12/2026 · Sobras do desenho antigo (#214)
 ## [0.51.2] — 25/12/2026 · Aviso do Arcade e ajustes depois do QA da 0.51.1 (#214)
 ## [0.51.1] — 25/12/2026 · Correções do QA da 0.51.0 (#214)
